@@ -1,0 +1,22 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.1/blink-cli_0.1.1_windows_amd64.zip",
+            "bin": [
+                "blink.exe"
+            ],
+            "hash": "765a61ece848841a19c7c932cb3b00c7f56ee8439dfeb37717f84d004e0c2ade"
+        },
+        "arm64": {
+            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.1/blink-cli_0.1.1_windows_arm64.zip",
+            "bin": [
+                "blink.exe"
+            ],
+            "hash": "22d5ee9a2e72ce27644c57a339a3ef69eafc7b0acedbf8585a04a8fda9e4d4ef"
+        }
+    },
+    "homepage": "https://github.com/MALTOisHERE/blink-cli",
+    "license": "MIT",
+    "description": "A CLI for Blink, the self-hosted, end-to-end encrypted secret sharing service"
+}
