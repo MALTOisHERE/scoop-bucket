@@ -1,19 +1,19 @@
 {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.4/blink-cli_0.1.4_windows_amd64.zip",
+            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.5/blink-cli_0.1.5_windows_amd64.zip",
             "bin": [
                 "blink.exe"
             ],
-            "hash": "cec23e6b221f0ab210993b1b975b220b1a2b304f2366601cb06b98c6d86e0c5d"
+            "hash": "285a89b87cd6fbc48b57696a10f74c769d6ced4859dd53acc023a4e883f51025"
         },
         "arm64": {
-            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.4/blink-cli_0.1.4_windows_arm64.zip",
+            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.5/blink-cli_0.1.5_windows_arm64.zip",
             "bin": [
                 "blink.exe"
             ],
-            "hash": "9adcff2993d665c2e6ba8aeeb8e85f4cf3a928b1cc95e278d5132ab29ef00c7a"
+            "hash": "d1fd00bcab06724e2322d5a87900cfa729df09f98f40cd09ad3664d97d04f42e"
         }
     },
     "homepage": "https://github.com/MALTOisHERE/blink-cli",
