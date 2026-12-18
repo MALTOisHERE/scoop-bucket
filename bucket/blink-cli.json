@@ -1,22 +1,22 @@
 {
-    "version": "0.1.8",
+    "version": "0.1.9",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.8/blink-cli_0.1.8_windows_amd64.zip",
+            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.9/blink-cli_0.1.9_windows_amd64.zip",
             "bin": [
                 "blink.exe"
             ],
-            "hash": "49a984f0b9bd3b86702982936ea37a397fee60db3444f6fc0a4d04186a83c906"
+            "hash": "4d0c4e11d2dfaa9081daaab1ad8bbe8844395ee23366d5fffc9633dfc9eeccbe"
         },
         "arm64": {
-            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.8/blink-cli_0.1.8_windows_arm64.zip",
+            "url": "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.9/blink-cli_0.1.9_windows_arm64.zip",
             "bin": [
                 "blink.exe"
             ],
-            "hash": "5a3d61d40ceb49581df93dfee0ccd237c35db41bf489c83a878988caef263ece"
+            "hash": "335e013d5af3d0737c3fa37f6df0b97fa2010277c2df98dab23f7b1b9e5fb05d"
         }
     },
     "homepage": "https://github.com/MALTOisHERE/blink-cli",
-    "license": "MIT",
+    "license": "AGPL-3.0-only",
     "description": "A CLI for Blink, the self-hosted, end-to-end encrypted secret sharing service"
 }
